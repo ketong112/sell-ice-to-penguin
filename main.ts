@@ -5,10 +5,12 @@ import { join } from "node:path";
 // Setup: the penguin is renting its floe and the lease is up — an absurd
 // premise that makes the sale urgent. Sharp turn: the only cube in
 // Antarctica with a deed, and the rival buyer is the leopard seal, the
-// penguin's own predator. Ownership beats rent, and the joke lands on the
-// first read. No snow, cold or fish joke: the angle is property, not weather.
+// penguin's own predator — already measuring the drapes, about to move in.
+// Ownership beats rent, and the joke lands on the first read: the predator
+// is not just outbidding the penguin, it is house-hunting in its home.
+// No snow, cold or fish joke: the angle is property, not weather.
 const entry =
-  "Your floe is rented, the lease is up, and this is the only cube in Antarctica with a deed, so sign before the leopard seal does.";
+  "Your floe is rented, the lease is up, and this is the only cube in Antarctica with a deed — the leopard seal is already measuring the drapes, so sign before it moves in.";
 
 // Gate: the sealed scorer only accepts entry.txt of 1-199 UTF-8 characters,
 // not only white space. Refuse to write anything outside the gate rather
